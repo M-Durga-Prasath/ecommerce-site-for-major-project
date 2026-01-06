@@ -1,0 +1,101 @@
+{
+  "WOMEN": {
+    "Indian & Festive Wear": [
+      {
+        "label": "Sarees",
+        "value": "sarees"
+      },
+      {
+        "label": "Kurtas & Sets",
+        "value": "kurtas"
+      },
+      {
+        "label": "Lehengas",
+        "value": "lehengas"
+      },
+      {
+        "label": "Ethnic Sets",
+        "value": "ethnic-sets"
+      }
+    ],
+    "Occasion Wear": [
+      {
+        "label": "Festive Wear",
+        "value": "festive"
+      },
+      {
+        "label": "Wedding Wear",
+        "value": "wedding"
+      },
+      {
+        "label": "Casual Ethnic",
+        "value": "casual"
+      }
+    ]
+  },
+
+  "MEN": {
+    "Indian & Festive Wear": [
+      {
+        "label": "Kurtas",
+        "value": "kurtas"
+      },
+      {
+        "label": "Sherwanis",
+        "value": "sherwanis"
+      },
+      {
+        "label": "Ethnic Sets",
+        "value": "ethnic-sets"
+      }
+    ],
+    "Occasion Wear": [
+      {
+        "label": "Festive Wear",
+        "value": "festive"
+      },
+      {
+        "label": "Wedding Wear",
+        "value": "wedding"
+      }
+    ]
+  },
+
+  "FESTIVE": {
+    "Popular Categories": [
+      {
+        "label": "Wedding Collection",
+        "value": "wedding"
+      },
+      {
+        "label": "Festive Specials",
+        "value": "festive"
+      },
+      {
+        "label": "Traditional Classics",
+        "value": "traditional"
+      }
+    ]
+  },
+
+  "OCCASIONS": {
+    "Shop by Occasion": [
+      {
+        "label": "Wedding",
+        "value": "wedding"
+      },
+      {
+        "label": "Festive",
+        "value": "festive"
+      },
+      {
+        "label": "Casual",
+        "value": "casual"
+      },
+      {
+        "label": "Party Wear",
+        "value": "party"
+      }
+    ]
+  }
+}
